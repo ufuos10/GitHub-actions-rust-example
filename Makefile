@@ -4,7 +4,7 @@ rustup:
 
 rust-source:
 	@echo "Sourcing Rust environment..."
-	source $HOME/.cargo/env
+	. "$$HOME/.cargo/env"
 
 
 rust-version:
